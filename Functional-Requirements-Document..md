@@ -24,3 +24,10 @@
 |21 |View profiles. |High |See what other users are posting.|
 |22 |Report technical issues. |High |If app is glitchy let us know. |
 |23 |Send private messages. |High |Communication that is not public. |
+|24 |Search for topics. |High |People would search for things to learn. |
+|25 |Create relationships |High |Allow people who share interests interact personally. |
+|26 |Message other users. |High |Personal interaction. |
+|27 |Interact with other peoples posts. |High |Interactive and supportive. |
+|28 |Post original content. |High |Whatever the user wants to teach their followers, or by keyword search. |
+|29 |Identity Verification. |High |A responsibility of app monitors would be to determine if a user is a Sensei by any outside parameters (Ex, famous athlete). |
+|30 |Those who have been determined a verified Sensei will have post priority. |High |When topics are searched theirs will appear in "famous section". | 
