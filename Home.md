@@ -6,3 +6,5 @@
 [Use-Case Diagram](https://github.com/ZaneKesler/Sensei/wiki/Use-Case-Diagram)
 
 [Improved Use-Case Diagram](https://github.com/ZaneKesler/Sensei/wiki/Improved-Use-Case-Diagram)
+
+[Improved Use-Case Diagram #2](https://github.com/ZaneKesler/Sensei/wiki/Improved-Use-Case-Diagram-%232)
