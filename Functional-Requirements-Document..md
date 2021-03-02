@@ -31,3 +31,7 @@
 |28 |Post original content. |High |Whatever the user wants to teach their followers, or by keyword search. |
 |29 |Identity Verification. |High |A responsibility of app monitors would be to determine if a user is a Sensei by any outside parameters (Ex, famous athlete). |
 |30 |Those who have been determined a verified Sensei will have post priority. |High |When topics are searched theirs will appear in "famous section". | 
+|31 |Login |High |Function of having an account. |
+|32 |Logout |High |Function of having an account. |
+
+
