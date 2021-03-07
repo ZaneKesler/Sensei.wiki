@@ -8,3 +8,5 @@
 [Improved Use-Case Diagram](https://github.com/ZaneKesler/Sensei/wiki/Improved-Use-Case-Diagram)
 
 [Improved Use-Case Diagram #2](https://github.com/ZaneKesler/Sensei/wiki/Improved-Use-Case-Diagram-%232)
+
+[Improved Use-Case Diagram #3](https://github.com/ZaneKesler/Sensei/wiki/Improved-Use-Case-Diagram-%233)
