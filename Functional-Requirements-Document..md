@@ -33,5 +33,7 @@
 |30 |Those who have been determined a verified Sensei will have post priority. |High |When topics are searched theirs will appear in "famous section". | 
 |31 |Login |High |Function of having an account. |
 |32 |Logout |High |Function of having an account. |
+|33 |Profile Bio |Med |Self description |
+|34 |Add Profile Picture |High |Easily identifiable |
 
 
