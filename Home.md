@@ -12,3 +12,5 @@
 [Improved Use-Case Diagram #3](https://github.com/ZaneKesler/Sensei/wiki/Improved-Use-Case-Diagram-%233)
 
 [Registration Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Registration-Sequence-Diagram)
+
+[Login Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Login-Sequence-Diagram)
