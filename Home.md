@@ -14,3 +14,5 @@
 [Registration Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Registration-Sequence-Diagram)
 
 [Login Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Login-Sequence-Diagram)
+
+[Content Post Diagram](https://github.com/ZaneKesler/Sensei/wiki/Content-Post-Sequence-Diagram)
