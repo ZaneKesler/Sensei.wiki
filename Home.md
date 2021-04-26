@@ -17,8 +17,8 @@
 
 [Content Post Diagram](https://github.com/ZaneKesler/Sensei/wiki/Content-Post-Sequence-Diagram)
 
-[View Feed](https://github.com/ZaneKesler/Sensei/wiki/View-Feed)
+[View Feed Diagram](https://github.com/ZaneKesler/Sensei/wiki/View-Feed-Diagram)
 
-[Search Content](https://github.com/ZaneKesler/Sensei/wiki/Search-Content)
+[Search Content Diagram](https://github.com/ZaneKesler/Sensei/wiki/Search-Content)
 
-[Relationships](https://github.com/ZaneKesler/Sensei/wiki/Relationships)
+[Relationships Diagram](https://github.com/ZaneKesler/Sensei/wiki/Relationships)
