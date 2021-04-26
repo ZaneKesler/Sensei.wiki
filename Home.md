@@ -20,3 +20,5 @@
 [View Feed](https://github.com/ZaneKesler/Sensei/wiki/View-Feed)
 
 [Search Content](https://github.com/ZaneKesler/Sensei/wiki/Search-Content)
+
+[Relationships](https://github.com/ZaneKesler/Sensei/wiki/Relationships)
