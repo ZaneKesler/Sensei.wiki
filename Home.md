@@ -19,6 +19,6 @@
 
 [View Feed Diagram](https://github.com/ZaneKesler/Sensei/wiki/View-Feed-Diagram)
 
-[Search Content Diagram](https://github.com/ZaneKesler/Sensei/wiki/Search-Content)
+[Search Content Diagram](https://github.com/ZaneKesler/Sensei/wiki/Search-Content-Diagram)
 
 [Relationships Diagram](https://github.com/ZaneKesler/Sensei/wiki/Relationships)
