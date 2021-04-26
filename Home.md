@@ -15,14 +15,16 @@
 
 [Login Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Login-Sequence-Diagram)
 
-[Content Post Diagram](https://github.com/ZaneKesler/Sensei/wiki/Content-Post-Sequence-Diagram)
+[Content Post Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Content-Post-Sequence-Diagram)
 
-[View Feed Diagram](https://github.com/ZaneKesler/Sensei/wiki/View-Feed-Diagram)
+[View Feed Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/View-Feed-Diagram)
 
-[Search Content Diagram](https://github.com/ZaneKesler/Sensei/wiki/Search-Content-Diagram)
+[Search Content Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Search-Content-Diagram)
 
-[Relationships Diagram](https://github.com/ZaneKesler/Sensei/wiki/Relationships-Diagram)
+[Relationships Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Relationships-Diagram)
 
 [Edit Profile Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Edit-Profile-Sequence-Diagram)
 
 [Verify Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Verify-Sequence-Diagram)
+
+[Report Issue Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Report-Issue-Sequence-Diagram)
