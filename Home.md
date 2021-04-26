@@ -19,12 +19,12 @@
 
 [View Feed Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/View-Feed-Sequence-Diagram)
 
-[Search Content Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Search-Content-Diagram)
+[Search Content Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Search-Content-Sequence-Diagram)
 
 [Relationships Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Relationships-Sequence-Diagram)
 
 [Edit Profile Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Edit-Profile-Sequence-Diagram)
 
-[Verify Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Search-Content-Sequence-Diagram)
+[Verify Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Verify-Sequence-Diagram)
 
 [Report Issue Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Report-Issue-Sequence-Diagram)
