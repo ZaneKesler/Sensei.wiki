@@ -18,3 +18,5 @@
 [Content Post Diagram](https://github.com/ZaneKesler/Sensei/wiki/Content-Post-Sequence-Diagram)
 
 [View Feed](https://github.com/ZaneKesler/Sensei/wiki/View-Feed)
+
+[Search Content](https://github.com/ZaneKesler/Sensei/wiki/Search-Content)
