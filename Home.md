@@ -21,7 +21,7 @@
 
 [Search Content Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Search-Content-Diagram)
 
-[Relationships Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Relationships-Diagram)
+[Relationships Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Relationships-Sequence-Diagram)
 
 [Edit Profile Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Edit-Profile-Sequence-Diagram)
 
