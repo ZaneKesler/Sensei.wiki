@@ -25,6 +25,6 @@
 
 [Edit Profile Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Edit-Profile-Sequence-Diagram)
 
-[Verify Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Verify-Sequence-Diagram)
+[Verify Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Search-Content-Sequence-Diagram)
 
 [Report Issue Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Report-Issue-Sequence-Diagram)
