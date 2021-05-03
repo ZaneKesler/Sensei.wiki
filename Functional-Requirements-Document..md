@@ -23,7 +23,7 @@
 |20 |Delete posts. |High | |
 |21 |View profiles. |High |See what other users are posting.|
 |22 |Report technical issues. |High |If app is glitchy let us know. |
-|23 |Send private messages. |High |Communication that is not public. |
+|23 ||
 |24 |
 |25 |Create relationships |High |Allow people who share interests interact personally. |
 |26 |Message other users. |High |Personal interaction. |
