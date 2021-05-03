@@ -27,10 +27,10 @@
 |24 |
 |25 |
 |26 |Message other users. |High |Personal interaction. |
-|27 |Interact with other peoples posts. |High |Interactive and supportive. |
+|27 |
 |28 |Post original content. |High |Whatever the user wants to teach their followers, or by keyword search. |
 |29 |Identity Verification. |High |A responsibility of app monitors would be to determine if a user is a Sensei by any outside parameters (Ex, famous athlete). |
-|30 |Those who have been determined a verified Sensei will have post priority. |High |When topics are searched theirs will appear in "famous section". | 
+|30 | 
 |31 |Login |High |Function of having an account. |
 |32 |Logout |High |Function of having an account. |
 |33 |Profile Bio |Med |Self description |
