@@ -25,7 +25,7 @@
 |22 |Report technical issues. |High |If app is glitchy let us know. |
 |23 ||
 |24 |
-|25 |Create relationships |High |Allow people who share interests interact personally. |
+|25 |
 |26 |Message other users. |High |Personal interaction. |
 |27 |Interact with other peoples posts. |High |Interactive and supportive. |
 |28 |Post original content. |High |Whatever the user wants to teach their followers, or by keyword search. |
