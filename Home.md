@@ -9,7 +9,7 @@
 
 [Login Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Login-Sequence-Diagram)
 
-[View Profile Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/View-User-Profile-Sequence-Diagram
+[View Profile Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/View-User-Profile-Sequence-Diagram)
 
 [Post Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Post-Sequence-Diagram)
 
