@@ -1,2 +1,2 @@
 # Login Sequence Diagram
-![](https://raw.githubusercontent.com/ZaneKesler/Sensei/gh-pages/KeslerZane-Login.png)
+![](https://github.com/ZaneKesler/Sensei/blob/gh-pages/Login_Seq.png)
