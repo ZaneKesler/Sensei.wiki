@@ -1,15 +1,4 @@
 # Project Documentation for the Sensei App.
-[Functional Requirements](https://github.com/ZaneKesler/Sensei/wiki/Functional-Requirements-Document.)
-
-[Non-Functional Requirements](https://github.com/ZaneKesler/Sensei/wiki/Non-functional-Requirements-Document.)
-
-[Use-Case Diagram](https://github.com/ZaneKesler/Sensei/wiki/Use-Case-Diagram)
-
-[Improved Use-Case Diagram](https://github.com/ZaneKesler/Sensei/wiki/Improved-Use-Case-Diagram)
-
-[Improved Use-Case Diagram #2](https://github.com/ZaneKesler/Sensei/wiki/Improved-Use-Case-Diagram-%232)
-
-[Improved Use-Case Diagram #3](https://github.com/ZaneKesler/Sensei/wiki/Improved-Use-Case-Diagram-%233)
 
 [Use-Case Diagram (post sequence diagrams)](https://github.com/ZaneKesler/Sensei/wiki/Use-Case-Diagram-(post-sequence-diagrams))
 
