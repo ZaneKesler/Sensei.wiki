@@ -19,6 +19,8 @@
 
 [Post Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Post-Sequence-Diagram)
 
+[Delete Post Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Delete-Post-Sequence-Diagram)
+
 [View Feed Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/View-Feed-Sequence-Diagram)
 
 [Search Content Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Search-Content-Sequence-Diagram)
