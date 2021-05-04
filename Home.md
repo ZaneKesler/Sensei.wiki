@@ -3,7 +3,7 @@
 
 [Non-Functional Requirements](https://github.com/ZaneKesler/Sensei/wiki/Non-functional-Requirements-Document.)
 
-[Use-Case Diagram (post sequence diagrams)](https://github.com/ZaneKesler/Sensei/wiki/Use-Case-Diagram-(post-sequence-diagrams))
+[Use-Case Diagram](https://github.com/ZaneKesler/Sensei/wiki/Use-Case-Diagram)
 
 [Registration Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Registration-Sequence-Diagram)
 
