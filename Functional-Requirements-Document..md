@@ -9,14 +9,14 @@
 |6 |View interactive feed |High |Live updated | 
 |7 |Share Externally |High |Able to share link via other apps like Snapchat, or Facebook|
 |8 |Edit profile |High |Change profile picture, name, etc 
-|9 |Manage posts |High |Edit and delete posts. |
+|9 |Manage posts |High |Edit and delete posts |
 |10 |View profiles |High |See what other users are posting, and choose to follow/unfollow/ or block them.|
 |11 |Report technical issues |High |If app is glitchy let us know |
 |12 |View your profile |High | Base use-case for many profile functions |
-|13 |View Notifications |High |Base use-case for interaction, and a platform to respond to follow requests. |
+|13 |View Notifications |High |Base use-case for interaction, and a platform to respond to follow requests |
 |14 |Message |High |Chat with other users |
-|15 |Identity Verification. |High |A responsibility of app monitors would be to determine if a user is a Sensei by any outside parameters (Ex, famous athlete). |
-|16 |Login |High |Function of having an account. |
-|17 |Logout |High |Function of having an account. | 
+|15 |Identity Verification. |High |A responsibility of app monitors would be to determine if a user is a Sensei by any outside parameters (Ex, famous athlete) |
+|16 |Login |High |Function of having an account |
+|17 |Logout |High |Function of having an account | 
 
 
