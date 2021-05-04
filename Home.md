@@ -23,7 +23,7 @@
 
 [Edit Post Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Edit-Post-Sequence-Diagram)
 
-[View Feed Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/View-Feed-Sequence-Diagram)
+[View Feed Sequence Diagram (Includes sequences for interacting with posts (like, share, share externally, sensei share, report))](https://github.com/ZaneKesler/Sensei/wiki/View-Feed-Sequence-Diagram)
 
 [Search Content Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Search-Content-Sequence-Diagram)
 
