@@ -27,9 +27,9 @@
 
 [Search Content Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Search-Content-Sequence-Diagram)
 
-[Notifications Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Notifications-Sequence-Diagram)
+[Notifications Sequence Diagram (Includes sequence for accept/deny follow requests.)](https://github.com/ZaneKesler/Sensei/wiki/Notifications-Sequence-Diagram)
 
-[Messages Sequence Diagram (Includes sequence for accept/deny follow requests.)](https://github.com/ZaneKesler/Sensei/wiki/Messages-Sequence-Diagram)
+[Messages Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Messages-Sequence-Diagram)
 
 [View Profile Sequence Diagram (Includes sequences for unfollowing, following, and blocking.)](https://github.com/ZaneKesler/Sensei/wiki/View-Profile-Sequence-Diagram)
 
