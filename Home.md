@@ -17,7 +17,7 @@
 
 [Login Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Login-Sequence-Diagram)
 
-[Content Post Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Content-Post-Sequence-Diagram)
+[Post Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Post-Sequence-Diagram)
 
 [View Feed Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/View-Feed-Sequence-Diagram)
 
