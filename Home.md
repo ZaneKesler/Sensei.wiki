@@ -31,7 +31,7 @@
 
 [Messages Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Messages-Sequence-Diagram)
 
-[View Profile Sequence Diagram (Includes sequences for unfollowing, following, and blocking.)](https://github.com/ZaneKesler/Sensei/wiki/View-Profile-Sequence-Diagram)
+[View Profile Sequence Diagram (Includes sequence for unfollowing, following, and blocking.)](https://github.com/ZaneKesler/Sensei/wiki/View-Profile-Sequence-Diagram)
 
 [Edit Profile Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Edit-Profile-Sequence-Diagram)
 
