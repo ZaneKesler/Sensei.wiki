@@ -10,7 +10,7 @@
 |7 |Share Externally |High |Able to share link via other apps like Snapchat, or Facebook|
 |8 |Edit profile |High |Change profile picture, name, etc 
 |9 |Manage posts |High |Edit and delete posts. |
-|10 |View profiles |High |See what other users are posting, choose to follow/unfollow/ or block|
+|10 |View profiles |High |See what other users are posting, and choose to follow/unfollow/ or block them.|
 |11 |Report technical issues |High |If app is glitchy let us know |
 |12 |Manage profile |High | Base use-case for many profile functions |
 |13 |View Notifications |High |Base use-case for interaction, and a platform to respond to follow requests. |
