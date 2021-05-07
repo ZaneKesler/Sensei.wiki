@@ -18,4 +18,4 @@
 |15 |User should be able to login |High |Function of having an account |
 |16 |User should be able to logout |High |Function of having an account | 
 |17 |User should be able to share a post |High | |
-
+|18 |User should be able enter info |High |Upon registration (interests, profile pic, bio) |
