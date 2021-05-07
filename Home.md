@@ -19,7 +19,7 @@
 
 [View Feed Sequence Diagram (Includes sequences for interacting with posts (like, share, share externally, sensei share, report))](https://github.com/ZaneKesler/Sensei/wiki/View-Feed-Sequence-Diagram)
 
-[Search Content Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Search-Content-Sequence-Diagram)
+[Search Content Sequence Diagram (includes sequence for view others profiles)](https://github.com/ZaneKesler/Sensei/wiki/Search-Content-Sequence-Diagram)
 
 [Notifications Sequence Diagram (Includes sequence for accept/deny follow requests.)](https://github.com/ZaneKesler/Sensei/wiki/Notifications-Sequence-Diagram)
 
