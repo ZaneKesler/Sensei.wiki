@@ -31,4 +31,6 @@
 
 [Identity Verification Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Verify-Sequence-Diagram)
 
+[Logout Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Logout-Sequence-Diagram)
+
 [Report Issue Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Report-Issue-Sequence-Diagram)
