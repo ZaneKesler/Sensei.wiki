@@ -5,7 +5,7 @@
 
 [Use-Case Diagram](https://github.com/ZaneKesler/Sensei/wiki/Use-Case-Diagram)
 
-[Registration Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Registration-Sequence-Diagram)
+[Registration Sequence Diagram (includes sequence for entering info)](https://github.com/ZaneKesler/Sensei/wiki/Registration-Sequence-Diagram)
 
 [Login Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Login-Sequence-Diagram)
 
