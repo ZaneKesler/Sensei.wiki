@@ -3,7 +3,7 @@
 | ---| ---         | ---      | ---     |
 |1 |User should be able to create account |High |Includes selecting interested topics, bio, and a profile picture. |
 |2 |User should be able to Search |High | Most valuable. People would search for things to learn, or accounts. |
-|3 |User should be able to upload media |High |Picture, video, text, sound. All mediums will be included to be inclusive to those that have impairments. |
+|3 |User should be able to post |High |Picture, video, text, sound. All mediums will be included to be inclusive to those that have impairments. |
 |4 |User should be able to interact with others posts |High |Like, Comment, Report |
 |5 |User should be able to view interactive feed |High |Live updated | 
 |6 |User should be able to share Externally |High |Able to share link via other apps like Snapchat, or Facebook|
