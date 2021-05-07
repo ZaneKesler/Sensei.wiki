@@ -12,7 +12,7 @@
 |9 |User should be able to view profiles |High |See what other users are posting, and choose to follow/unfollow/ or block them.|
 |10 |User should be able to report  issues |High |If app is glitchy let us know |
 |11 |User should be able to view their own profile |High | Base use-case for many profile functions |
-|12 |User should be able to view Notifications |High | |
+|12 |User should be able to view notifications |High | |
 |13 |User should be able to message |High |Chat with other users |
 |14 |User should be able to identity Verification. |High |Record if a user is a Sensei by any outside parameters (Ex, famous athlete) |
 |15 |User should be able to login |High |Function of having an account |
