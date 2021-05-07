@@ -21,3 +21,4 @@
 |18 |User should be able enter info |High |Upon registration (interests, profile pic, bio) |
 |19 |User should be able to respond to follow requests |High | |
 |20 |User should be able to follow, unfollow and block others |High | |
+|21 |User should be able to accept follow requests |High | |
