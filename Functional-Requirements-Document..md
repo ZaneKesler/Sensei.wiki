@@ -20,3 +20,4 @@
 |17 |User should be able to share a post |High | |
 |18 |User should be able enter info |High |Upon registration (interests, profile pic, bio) |
 |19 |User should be able to respond to follow requests |High | |
+|20 |User should be able to follow, unfollow and block others |High | |
