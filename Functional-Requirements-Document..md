@@ -15,7 +15,7 @@
 |12 |View your profile |High | Base use-case for many profile functions |
 |13 |View Notifications |High |Base use-case for interaction, and a platform to respond to follow requests |
 |14 |Message |High |Chat with other users |
-|15 |Identity Verification. |High |A responsibility of app monitors would be to determine if a user is a Sensei by any outside parameters (Ex, famous athlete) |
+|15 |Identity Verification. |High |Record if a user is a Sensei by any outside parameters (Ex, famous athlete) |
 |16 |Login |High |Function of having an account |
 |17 |Logout |High |Function of having an account | 
 
