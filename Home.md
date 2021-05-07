@@ -13,7 +13,6 @@
 
 [Post Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Post-Sequence-Diagram)
 
-[Delete Post Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Delete-Post-Sequence-Diagram)
 
 [Edit Post Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Edit-Post-Sequence-Diagram)
 
