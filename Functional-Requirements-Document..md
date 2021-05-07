@@ -14,7 +14,7 @@
 |11 |User should be able to view their own profile |High | Base use-case for many profile functions |
 |12 |User should be able to view notifications |High | |
 |13 |User should be able to message |High |Chat with other users |
-|14 |User should be able to identity Verification. |High |Record if a user is a Sensei by any outside parameters (Ex, famous athlete) |
+|14 |User should be able to verify their identity. |High |Record if a user is a Sensei by any outside parameters (Ex, famous athlete) |
 |15 |User should be able to login |High |Function of having an account |
 |16 |User should be able to logout |High |Function of having an account | 
 |17 |User should be able to share a post |High | |
