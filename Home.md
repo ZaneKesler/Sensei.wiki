@@ -17,15 +17,15 @@
 
 [Edit Post Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Edit-Post-Sequence-Diagram)
 
-[View Feed Sequence Diagram (Includes sequences for interacting with posts (like, share, share externally, sensei share, report))](https://github.com/ZaneKesler/Sensei/wiki/View-Feed-Sequence-Diagram)
+[View Feed Sequence Diagram (includes sequences for interacting with posts (like, share, share externally, sensei share, report))](https://github.com/ZaneKesler/Sensei/wiki/View-Feed-Sequence-Diagram)
 
 [Search Content Sequence Diagram (includes sequence for view others profiles)](https://github.com/ZaneKesler/Sensei/wiki/Search-Content-Sequence-Diagram)
 
-[Notifications Sequence Diagram (Includes sequence for accept/deny follow requests.)](https://github.com/ZaneKesler/Sensei/wiki/Notifications-Sequence-Diagram)
+[Notifications Sequence Diagram (includes sequence for accept/deny follow requests.)](https://github.com/ZaneKesler/Sensei/wiki/Notifications-Sequence-Diagram)
 
 [Messages Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Messages-Sequence-Diagram)
 
-[View Profile Sequence Diagram (Includes sequence for unfollowing, following, and blocking.)](https://github.com/ZaneKesler/Sensei/wiki/View-Profile-Sequence-Diagram)
+[View Profile Sequence Diagram (includes sequence for unfollowing, following, and blocking.)](https://github.com/ZaneKesler/Sensei/wiki/View-Profile-Sequence-Diagram)
 
 [Edit Profile Sequence Diagram](https://github.com/ZaneKesler/Sensei/wiki/Edit-Profile-Sequence-Diagram)
 
