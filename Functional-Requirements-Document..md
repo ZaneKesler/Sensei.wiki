@@ -8,7 +8,7 @@
 |5 |User should be able to view interactive feed |High |Live updated | 
 |6 |User should be able to share Externally |High |Able to share link via other apps like Snapchat, or Facebook|
 |7 |User should be able to edit profile |High |Change profile picture, name, etc 
-|8 |User should be able to manage posts |High |Edit and delete posts |
+|8 |User should be able to edit posts |High |Edit and delete posts |
 |9 |User should be able to view profiles |High |See what other users are posting, and choose to follow/unfollow/ or block them.|
 |10 |User should be able to report technical issues |High |If app is glitchy let us know |
 |11 |User should be able to view their own profile |High | Base use-case for many profile functions |
